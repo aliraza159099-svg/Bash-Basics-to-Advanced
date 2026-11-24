@@ -2,7 +2,7 @@
 
 PS3="What do you want to check : "
 
-select option in Memory User Date files Directory Exit
+select option in Memory User Date files Directory E
 do
 	case $option in
 	Memory)

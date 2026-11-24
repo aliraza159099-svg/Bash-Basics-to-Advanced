@@ -1,6 +1,6 @@
 #!/bin/bash
 
-select option in Start Stop Restart Status Exit
+select option in Start Stop Restart Status Date Exit
 do
 	case $option in
 		Start)
@@ -14,6 +14,9 @@ do
 			;;
 		Status)
 			echo "Checking Status ........."
+			;;
+		Date)
+			echo "The time in your country is : " $(date)
 			;;
 		Exit)
 			break;;
