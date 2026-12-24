@@ -16,9 +16,10 @@ echo "Enter 0 to exit the loop"
 
 num=1
 
+#this is the main loop to keep running the program
 while [[ $num -ne 0 ]] 
 do
-	read -p "Enter your number: " num
+	read -p "Enter your number : " num
 case $num in
 	1)
 		echo "You select one"
