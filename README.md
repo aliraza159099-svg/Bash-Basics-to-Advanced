@@ -135,6 +135,12 @@ This project is open-sourced for learning purposes. Feel free to use these scrip
 
 **Ali Raza**
 
+**Student at PIEAS**
+
+**Eager and Open to Work in Cloud and Devops Related Roles**
+
+**Still Learning the FUndamentals of Cloud and Devops**
+
 *If this repository helped you learn something, consider giving it a ⭐!*
 
 </div>
