@@ -1,23 +1,19 @@
 #!/bin/bash
 #############################################################
-# Basic PC / System Information Checker
-#
-# Author : Ali Raza
-# Usage  : bash mini_project_01.sh
-#          or: chmod +x mini_project_01.sh && ./mini_project_01.sh
-#
+# Basic PC / System Information Checker for Linux User By Raza Balghari
+
 # Description:
 #   Prints a clean summary of basic information about the
 #   machine it's run on: OS, kernel, hostname, uptime, CPU,
 #   memory, disk usage, IP address, and logged-in users.
 #############################################################
-## Colors for good experience
+## Colors for the Headrer and the foorter 
 BOLD="\033[1m"
 CYAN="\033[36m"
 GREEN="\033[32m"
 RESET="\033[0m"
 
-# ---- Helper function to print a section header ----
+# Helper function to print a header section 
 print_header() {
     echo -e "${BOLD}${CYAN}-------------------------------------------${RESET}"
     echo -e "${BOLD}${CYAN} $1${RESET}"
@@ -25,7 +21,7 @@ print_header() {
 }
 
 clear
-echo -e "${BOLD}${GREEN}======= SYSTEM INFORMATION REPORT =======${RESET}"
+echo -e "${BOLD}${GREEN}======= SYSTEM INFORMATION REPORT =======${RESET}" #the first texts of the Report 
 echo -e "Generated on: $(date)"
 echo
 
